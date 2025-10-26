@@ -11,12 +11,14 @@
           <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.40/lombok-1.18.40.jar" />
         </processorPath>
         <module name="TrustWave_Banking_App" />
+        <module name="TrustWave_Banking_app" />
       </profile>
     </annotationProcessing>
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="TrustWave_Banking_App" options="-parameters" />
+      <module name="TrustWave_Banking_app" options="-parameters" />
     </option>
   </component>
 </project>
